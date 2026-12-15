@@ -1,25 +1,25 @@
 class KeresCli < Formula
   desc "Command-line client for Keres encrypted storage"
   homepage "https://github.com/Keres-rs/keres"
-  version "0.8.3"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Keres-rs/keres/releases/download/v0.8.3/keres-cli-v0.8.3-aarch64-apple-darwin.tar.gz"
-      sha256 "4602c8147523fc9b942ffefa89c0d6517f3374890273ce79c0751297a3a83c7a"
+      url "https://github.com/Keres-rs/keres/releases/download/v0.9.0/keres-cli-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4ed0c122b361f393f20e7e8796dd9c1a507c24aeb5f53e21238907492b356617"
     end
 
     on_intel do
-      url "https://github.com/Keres-rs/keres/releases/download/v0.8.3/keres-cli-v0.8.3-x86_64-apple-darwin.tar.gz"
-      sha256 "0f4a91b9f1e3ed59cbd6294cb436d208e421082ffb2938241d2aaaf3bb2cb7fa"
+      url "https://github.com/Keres-rs/keres/releases/download/v0.9.0/keres-cli-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "87a74a3c5ce2ba7008e7e3e5bcb72080441f4ed3e1a85dff4bbfc58bf6e8baf0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Keres-rs/keres/releases/download/v0.8.3/keres-cli-v0.8.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d5fd76f3ac6feb2ef902c8d3c6d549e0f66984a3ca9da578c30687eb51c7373b"
+      url "https://github.com/Keres-rs/keres/releases/download/v0.9.0/keres-cli-v0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0ff543a2399a31ee1b567b4a9629274933deb3e3e7caddece2de36a1f7555682"
     end
   end
 
